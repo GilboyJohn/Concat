@@ -1,13 +1,16 @@
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/jub0t/Concat@main/assets/concat-mark-dark.png" alt="Concat" width="100" />
+  <img src="assets/concat-mark-dark.png" alt="Concat" width="100" />
 </p>
 
 <h1 align="center">Concat</h1>
-<h3 align="center">The free, open-source, cross-platform video editor.</h3>
+<p align="center"><strong>Edit video, captions and sound on a single timeline.</strong></p>
+<p align="center"><a href="https://github.com/jub0t/Concat">Upstream project</a> · <a href="#build-from-source">Build the editor</a> · <a href="#try-a-frame-capture">Try a frame capture</a> · <a href="CONTRIBUTING.md">Contribute</a></p>
 
 <div align="center">
 
-<img src="https://cdn.jsdelivr.net/gh/jub0t/Concat@main/assets/editor.png" alt="Concat editor" width="100%" />
+<img src="assets/editor.png" alt="Concat displays a selected caption above its video clip, with text controls to the right and layered timeline tracks below." width="1000" />
+
+<sub>Adjust the caption at the playhead and check its placement against the video preview. The badges and downloads below belong to the upstream project.</sub>
 
 <p align="center">
   <a href="https://github.com/jub0t/Concat/releases"><img src="https://img.shields.io/github/downloads/jub0t/concat/total?style=flat&logo=github&logoColor=F8F8F8&label=Downloads&labelColor=212123&color=0568FD" alt="Total Downloads" /></a>
@@ -125,6 +128,14 @@ cargo fmt --check && cargo clippy --all-targets -- -D warnings   # what CI check
 ```
 
 If you change text the interface shows, run `python3 scripts/locales.py` from the repo root so the string inventory stays in sync. Full details live in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Try a frame capture
+
+This fork branch includes [the proposed frame capture changes](https://github.com/jub0t/Concat/pull/1166). Build this checkout to try them. Start with a short clip that you can share.
+
+1. Pause on a distinctive frame. Use **Save Video Frame As** to choose a file.
+2. Move the playhead and try **Quick Save Video Frame** twice.
+3. Open the saved files. Compare the frames with the preview and check that each quick save used a different name. If a file is missing, include the platform and the exact sequence in your report.
 
 ## How to Contribute
 

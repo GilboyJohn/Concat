@@ -4,6 +4,30 @@ Thanks for being here. Concat is a video editor that runs entirely on the
 user's machine, and it gets better mostly through people using it hard and
 reporting what broke.
 
+## Working in this fork
+
+This is a working copy of [Concat](https://github.com/jub0t/Concat). Check the upstream issue list, active pull requests and contribution rules before proposing a change there. A local branch can contain work that has not shipped upstream. Name the exact branch or commit you tested.
+
+### Choose one problem
+
+Start with the task that failed or the instruction that confused you. Combine related symptoms in one report. Explain who would benefit from a proposal and what a successful result would look like. Discuss large interface or format changes before building them.
+
+### Show what happened
+
+Give the environment, version, shortest reproduction, expected and observed results, and frequency when known. Incomplete reports are welcome. Distinguish a source observation from a run, and describe gaps instead of guessing. For a documentation problem, point to the first unworkable step.
+
+For editor issues, include operating system, build, source format, playhead position and the shortest editing sequence that shows the problem. Compare the preview with the exported image or video.
+
+Follow the setup and checks below. Use a synthetic clip to test frame capture. Keep preview checks, file decoding and full editor tests separate in the report.
+
+### Share evidence safely
+
+Use original or redistributable footage. Remove project paths, private filenames and account information from any screenshot. Capture the relevant task with a clean example. Add meaningful alt text and a caption that explains the result. If a screenshot cannot show the behavior, add a small test or text output. Report sensitive flaws through the upstream project's private security channel.
+
+### Request review
+
+Keep the diff focused and link any related work. Report exact checks, observed results and untested cases. Where practical, include a regression that fails on the old version. For documentation, verify links, examples and the rendered page. The human author reviews all changes, including AI-assisted work, and takes responsibility for the result before marking a draft ready. Follow the target repository's own terms and review process.
+
 ## The most valuable thing you can do
 
 Grab a build from the [Releases](https://github.com/jub0t/Concat/releases) page
